@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Jogo da Velha</h1>
+<p class="subtitle">Minimax explicável</p>
+
+<div class="game-container">
+  <div class="board-panel">
+    <p id="status">Sua vez (X)</p>
+    <div id="board" class="board"></div>
+    <button onclick="resetGame()">Reiniciar</button>
+  </div>
+
+  <div class="tree-panel">
+    <h3>Árvore de decisão da IA (O)</h3>
+    <div id="tree" class="tree-graphic"></div>
+  </div>
+</div>
+
+<!-- POPUP INICIAL -->
+<div id="startModal" class="modal">
+  <div class="modal-card">
+    <h2>Como funciona</h2>
+    <p>
+      Você joga como <strong>X</strong> e sempre começa.
+      A IA joga como <strong>O</strong> usando o algoritmo
+      <strong>Minimax</strong>.
+    </p>
+    <ul>
+      <li>Cada mini-tabuleiro é uma jogada possível da IA</li>
+      <li class="win">Verde: vitória da IA</li>
+      <li class="draw">Amarelo: empate</li>
+      <li class="lose">Vermelho: vitória do jogador</li>
+      <li>O contorno preto indica a melhor decisão</li>
+    </ul>
+    <button onclick="startGame()">Começar jogo</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
